@@ -1,14 +1,14 @@
 #!/bin/bash
 
-python3 FormatTaiwanDataPolarisWithParams_V1.4.py Close20261123
-python3 FormatTaiwanDataPolarisWithParams_V1.4.py Close20261124
-python3 FormatTaiwanDataPolarisWithParams_V1.4.py Close20261125
-python3 FormatTaiwanDataPolarisWithParams_V1.4.py Close20261126
-python3 FormatTaiwanDataPolarisWithParams_V1.4.py Close20261127
+# python3 FormatTaiwanDataPolarisWithParams_V1.4.py Close20261130
+# python3 FormatTaiwanDataPolarisWithParams_V1.4.py Close20261201
+# python3 FormatTaiwanDataPolarisWithParams_V1.4.py Close20261202
+# python3 FormatTaiwanDataPolarisWithParams_V1.4.py Close20261203
+# python3 FormatTaiwanDataPolarisWithParams_V1.4.py Close20261204
 
-python3 InsertTaiwanDataPolarisWithParams_V1.4.py Close20261123
-python3 InsertTaiwanDataPolarisWithParams_V1.4.py Close20261124
-python3 InsertTaiwanDataPolarisWithParams_V1.4.py Close20261125
-python3 InsertTaiwanDataPolarisWithParams_V1.4.py Close20261126
-python3 InsertTaiwanDataPolarisWithParams_V1.4.py Close20261127
+python3 InsertTaiwanDataPolarisWithParams_V1.4.py Close20261130
+python3 InsertTaiwanDataPolarisWithParams_V1.4.py Close20261201
+python3 InsertTaiwanDataPolarisWithParams_V1.4.py Close20261202
+python3 InsertTaiwanDataPolarisWithParams_V1.4.py Close20261203
+python3 InsertTaiwanDataPolarisWithParams_V1.4.py Close20261204
 
